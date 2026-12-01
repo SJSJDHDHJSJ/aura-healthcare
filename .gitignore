@@ -1,0 +1,17 @@
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+Frontend/dist/
+.env
+.env.*
+Backend/.env
+Backend/.env.*
+Frontend/.env
+Frontend/.env.*
+Backend/tests/
+**/*.test.js
+**/*.spec.js
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
